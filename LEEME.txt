@@ -1,0 +1,5 @@
+PORTFOLIO MATIAS BERTOGLIATI
+Subí todos los archivos de esta carpeta (no la carpeta contenedora) a la raíz del repositorio de GitHub. Activá Settings > Pages > Deploy from a branch > main > / (root).
+Para agregar proyectos: guardá imágenes en assets/images/ y reemplazá cada <div class="placeholder">...</div> por <img src="assets/images/nombre.jpg" alt="Descripción del trabajo">. Editá títulos y descripciones. Al hacer clic en una imagen se amplía.
+Para agregar el CV: guardá el PDF en assets/cv.pdf y reemplazá el texto CV en PDF: en actualización por <a class="btn" href="assets/cv.pdf" download>Descargar CV</a>.
+Revisá los datos de contacto antes de publicar. Las fuentes de Google requieren conexión; hay fuentes alternativas. No se incluyeron trabajos ficticios ni fechas o empresas inventadas.
